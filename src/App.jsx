@@ -1,12 +1,17 @@
 
 import './App.css'
+import DaisyUiNavber from './components/daisuUI/DaisyUiNavber'
+import Navber from './components/daisuUI/navber/Navber'
+
 
 function App() {
  
   return (
     <>
       
-      <h1 className='underline'>Vite + React</h1>
+      <Navber></Navber>
+      <DaisyUiNavber></DaisyUiNavber>
+      
       
     </>
   )
